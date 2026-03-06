@@ -1,0 +1,57 @@
+[
+  {
+    "id": "c1",
+    "name": "Hardware",
+    "questions": [
+      { "id": "q1", "value": 100, "type": "opcion_multiple", "pregunta": "¿Qué componente es considerado el 'cerebro' de la computadora?", "opciones": ["Disco Duro", "Memoria RAM", "CPU (Procesador)", "Tarjeta Madre"], "respuesta_correcta": "CPU (Procesador)", "explicacion": "El CPU procesa todas las instrucciones y cálculos." },
+      { "id": "q2", "value": 200, "type": "abierta", "pregunta": "Menciona un dispositivo que sirva tanto de entrada como de salida.", "respuesta_correcta": "Pantalla táctil, Impresora multifuncional, Casco VR", "explicacion": "Permiten ingresar información y también proyectan un resultado al usuario." },
+      { "id": "q3", "value": 300, "type": "opcion_multiple", "pregunta": "¿Cuál es la función principal de la Memoria RAM?", "opciones": ["Guardar archivos permanentemente", "Mejorar los gráficos de los juegos", "Almacenar datos temporales de programas en uso", "Enfriar el equipo"], "respuesta_correcta": "Almacenar datos temporales de programas en uso", "explicacion": "La RAM pierde sus datos al apagar la computadora; es memoria de trabajo ultrarrápida." },
+      { "id": "q4", "value": 400, "type": "abierta", "pregunta": "¿Qué significan las siglas SSD en almacenamiento?", "respuesta_correcta": "Solid State Drive (Unidad de Estado Sólido)", "explicacion": "Es más rápido que los discos duros mecánicos (HDD) tradicionales." },
+      { "id": "q5", "value": 500, "type": "opcion_multiple", "pregunta": "¿Cuál de estos puertos de video transmite también audio digital por defecto?", "opciones": ["VGA", "DVI", "HDMI", "PS/2"], "respuesta_correcta": "HDMI", "explicacion": "HDMI transmite alta definición de video y audio en un solo cable." }
+    ]
+  },
+  {
+    "id": "c2",
+    "name": "Redes e Internet",
+    "questions": [
+      { "id": "q6", "value": 100, "type": "abierta", "pregunta": "¿Qué significa WWW en una dirección de internet?", "respuesta_correcta": "World Wide Web", "explicacion": "Es la red informática mundial, un sistema de documentos de hipertexto." },
+      { "id": "q7", "value": 200, "type": "opcion_multiple", "pregunta": "¿Qué función cumple un Router (enrutador)?", "opciones": ["Generar electricidad", "Interconectar redes y dirigir el tráfico de internet", "Almacenar la base de datos de una página web", "Imprimir documentos en red"], "respuesta_correcta": "Interconectar redes y dirigir el tráfico de internet", "explicacion": "Envía los paquetes de datos por la ruta más eficiente." },
+      { "id": "q8", "value": 300, "type": "abierta", "pregunta": "¿Cuál es el propósito de una dirección IP?", "respuesta_correcta": "Identificar a un dispositivo de forma única en una red", "explicacion": "Es el equivalente al domicilio postal de la computadora en internet." },
+      { "id": "q9", "value": 400, "type": "opcion_multiple", "pregunta": "¿Qué protocolo se recomienda usar para que la navegación web sea más segura?", "opciones": ["HTTP", "FTP", "HTTPS", "SMTP"], "respuesta_correcta": "HTTPS", "explicacion": "La 'S' indica seguridad (cifrado SSL/TLS)." },
+      { "id": "q10", "value": 500, "type": "abierta", "pregunta": "En términos de red, ¿Qué es el 'Ping'?", "respuesta_correcta": "Una herramienta/medida de tiempo (latencia) para comprobar la conexión a un servidor", "explicacion": "Mide cuánto tarda un paquete de datos en ir y volver, expresado en milisegundos." }
+    ]
+  },
+  {
+    "id": "c3",
+    "name": "Software",
+    "questions": [
+      { "id": "q11", "value": 100, "type": "opcion_multiple", "pregunta": "¿Cuál de los siguientes NO es un Sistema Operativo?", "opciones": ["Windows", "Linux", "Microsoft Office", "Android"], "respuesta_correcta": "Microsoft Office", "explicacion": "Office es una suite de aplicaciones, no un sistema operativo." },
+      { "id": "q12", "value": 200, "type": "abierta", "pregunta": "¿A qué se le llama software de código abierto (Open Source)?", "respuesta_correcta": "Programa cuyo código fuente está disponible públicamente para ser estudiado o modificado", "explicacion": "No siempre significa gratis, sino libre para auditar y mejorar." },
+      { "id": "q13", "value": 300, "type": "opcion_multiple", "pregunta": "¿Qué es un Malware?", "opciones": ["Software diseñado para hacer daño", "Un accesorio de hardware", "Una red social", "Una marca de antivirus"], "respuesta_correcta": "Software diseñado para hacer daño", "explicacion": "Incluye virus, troyanos, ransomware, entre otros." },
+      { "id": "q14", "value": 400, "type": "abierta", "pregunta": "¿Qué extensión suele tener un archivo comprimido de Windows comúnmente?", "respuesta_correcta": ".zip o .rar", "explicacion": "Sirven para reducir el peso de uno o más archivos agrupados." },
+      { "id": "q15", "value": 500, "type": "opcion_multiple", "pregunta": "¿Qué programa realiza la función de compilar código?", "opciones": ["Navegador Web", "Compilador (IDE)", "Bloc de notas", "Calculadora"], "respuesta_correcta": "Compilador (IDE)", "explicacion": "Traduce el código escrito por humanos a lenguaje máquina." }
+    ]
+  },
+  {
+    "id": "c4",
+    "name": "Programación básica",
+    "questions": [
+      { "id": "q16", "value": 100, "type": "abierta", "pregunta": "¿Qué es un algoritmo?", "respuesta_correcta": "Un conjunto de pasos ordenados para resolver un problema o hacer una tarea.", "explicacion": "Como una receta de cocina, pero para las computadoras." },
+      { "id": "q17", "value": 200, "type": "opcion_multiple", "pregunta": "¿Qué lenguaje de programación le da la lógica interactiva a las páginas web?", "opciones": ["HTML", "CSS", "Python", "JavaScript"], "respuesta_correcta": "JavaScript", "explicacion": "HTML da la estructura, CSS el estilo y JS las funciones interactivas." },
+      { "id": "q18", "value": 300, "type": "abierta", "pregunta": "En programación, ¿Qué es una variable?", "respuesta_correcta": "Un espacio en memoria para guardar un dato que puede cambiar durante el programa.", "explicacion": "Por ejemplo, guardar el puntaje del jugador (score)." },
+      { "id": "q19", "value": 400, "type": "opcion_multiple", "pregunta": "¿Qué tipo de estructura es 'Si llueve -> llevar paraguas, de lo contrario -> no llevar nada'?", "opciones": ["Bucle (Loop)", "Condicional (If-Else)", "Función", "Variable"], "respuesta_correcta": "Condicional (If-Else)", "explicacion": "Permite que el código tome decisiones basadas en una condición." },
+      { "id": "q20", "value": 500, "type": "abierta", "pregunta": "¿Cual es el símbolo usado típicamente para comentarios en lenguajes como Javascript o C++?", "respuesta_correcta": "// (doble barra diagonal)", "explicacion": "Todo lo que va después es ignorado por la computadora." }
+    ]
+  },
+  {
+    "id": "c5",
+    "name": "Cultura Digital NEM",
+    "questions": [
+      { "id": "q21", "value": 100, "type": "opcion_multiple", "pregunta": "¿Cuál de las siguientes es una práctica de Ciudadanía Digital responsable?", "opciones": ["Compartir contraseñas", "Publicar datos personales de otros", "Verificar la información antes de compartirla", "Descargar juegos de sitios no oficiales"], "respuesta_correcta": "Verificar la información antes de compartirla", "explicacion": "Ayuda a combatir las 'Fake News' o noticias falsas publicadas." },
+      { "id": "q22", "value": 200, "type": "abierta", "pregunta": "¿A qué se le conoce como Huella Digital?", "respuesta_correcta": "El rastro de datos y acciones que dejamos al usar internet", "explicacion": "Incluye comentarios, likes, fotos subidas y páginas visitadas." },
+      { "id": "q23", "value": 300, "type": "opcion_multiple", "pregunta": "¿Qué es el Cyberbullying o Ciberacoso?", "opciones": ["Instalar un antivirus", "Una broma amigable", "El uso de medios digitales para acosar o intimidar a otros", "Borrar fotos antiguas de redes sociales"], "respuesta_correcta": "El uso de medios digitales para acosar o intimidar a otros", "explicacion": "Es un problema serio de acoso constante en plataformas digitales." },
+      { "id": "q24", "value": 400, "type": "abierta", "pregunta": "¿Qué es el Phishing?", "respuesta_correcta": "Una técnica de engaño para robar datos o contraseñas haciéndose pasar por correos/sitios oficiales.", "explicacion": "Generalmente ocurre vía correo electrónico o mensajes alarmistas falsos." },
+      { "id": "q25", "value": 500, "type": "opcion_multiple", "pregunta": "¿Qué es un creador de contenido responsable?", "opciones": ["Alguien que roba videos para más likes", "Alguien que respeta los derechos de autor y aporta valor positivo a su comunidad", "Alguien que nunca usa internet", "Alguien que daña hardware a propósito"], "respuesta_correcta": "Alguien que respeta los derechos de autor y aporta valor positivo a su comunidad", "explicacion": "Parte de las metas de la cultura digital en la NEM." }
+    ]
+  }
+]
